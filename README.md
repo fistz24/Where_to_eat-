@@ -1,17 +1,20 @@
 # Where to eat? 🍀
 
-A pastel gacha machine that picks a restaurant in Surabaya for you. Rotate the dial, watch a capsule open, and go eat.
+A gacha machine that picks a restaurant in Surabaya, Indonesia for you. Rotate the dial, watch a capsule open, and go eat.
 
 ## The pain point
 
 "Where do you want to eat?" "Anything." "Okay, sushi?" "Hmm, not that."
-
 Deciding where to eat can take longer than it should:
 
 - **Too many options.** Scrolling maps and social feeds adds choices without making the decision.
 - **Nobody wants to choose.** In a group, picking means being blamed if it's bad.
 - **Saved places get forgotten.** Favorites pile up in screenshots and bookmarks.
 - **Dead ends.** You agree on a place, then find out it's closed.
+
+Assuming you spend 30 minutes deciding where to eat, 2x–3x a week...
+That's 52–78 hours a year spent answering that one question?!
+There has to be a better way!
 
 ## The solution
 
@@ -33,7 +36,7 @@ My first version had preference filters, group rooms, voting and a restaurant ma
 
 ## Built with
 
-HTML, CSS and JavaScript in one file, [three.js](https://threejs.org/) r128 for the machine and the Web Audio API for sound. Built with help from Claude.
+HTML, CSS and JavaScript in one file, [three.js](https://threejs.org/) r128 for the machine and the Web Audio API for sound.
 
 ## Run it
 
