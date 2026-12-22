@@ -1,4 +1,4 @@
-# Where to eat? 🍀
+# Where to eat?
 
 A gacha machine that picks a restaurant in Surabaya, Indonesia for you. Rotate the dial, watch a capsule open, and go eat.
 
